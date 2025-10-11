@@ -5,20 +5,16 @@
 南+ 免空资源区| https://snow-plus.net/thread.php?fid-6.html| 论坛性质|
 ACGCBK - ACGBUSTER| https://www.acgcbk.com https://www.acgcbk11.vip/| 积分下载|
 ACG嘤嘤怪| https://acgyyg.ru| 免费|
-失落小站 - galgame资源站| https://www.shinnku.com| 免费|
+真红小站 - galgame资源站| https://www.shinnku.com| 免费|
 量子ACG| https://lzacg.org| 免费|
 我的Galgame资源发布站 - 忧郁的loli_忧郁的弟弟| https://www.ttloli.com| 免费|
 ACG资源网 - 带你探索不一样的世界| https://www.acgnzy.com| 免费|
 奇奇资源 |https://cenyou.net| 免费|
 小鳥遊暁の会员制餐厅| https://t-satoru.top| 免费|
-ACG资源网 - 带你探索不一样的世界| https://www.acgnzy.com| 免费|
 小鳥遊曉の幻想鄉| https://pan.t-satoru.top/ode5/Galgames| 免费|
 青桔网| https://qingjuacg.top| 免费|
-迪亚米乌 - 绅士资源-绅士之家| https://diamiu.com| 免费|
-acgxgame - 免费绅士游戏,免费成人游戏,免费电脑游戏,免费安卓游戏,免费手机游戏,免费ACG游戏,免费动漫,免费小说,电子书,成人小说| https://www.acgxgame.com/| 免费|
-姬路白雪の资源小站| https://pan.jlbx.xyz| 免费|
+acgxgame - 免费绅士游戏| https://www.acgxgame.com/| 免费|
 萌次元 – (￣▽￣)~*一个可爱和用爱发电的ACG小圈！| https://wocao.18mcy.org 。https://18moe.net/up.html| 免费|
-萌萌御所 - ★ACG资源分享社区★| https://www.mmys.one| 免费|
 芯幻 – 次元★一个ACG小圈子ovo!| https://xhcyra.com| 免费|
 姬路白雪の资源小站| https://pan.jlbx.xyz| 免费|
 Galgame下载_汉化Galgame_GALXP分享你的XP| https://www.galxp.com/| 免费|
