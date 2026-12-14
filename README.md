@@ -5,7 +5,7 @@
 南+ 免空资源区| https://snow-plus.net/thread.php?fid-6.html| 论坛性质|
 ACGCBK - ACGBUSTER| https://www.acgcbk.com https://www.acgcbk11.vip/| 积分下载|
 ACG嘤嘤怪| https://acgyyg.ru| 免费|
-| SakuGAL - 免费galgame资源站，每日更新| https://sakugal.com| 免费|
+| SakuGAL - 免费galgame资源站，每日更新| https://game.sakugal.one| 免费|
 真红小站 - galgame资源站| https://www.shinnku.com| 免费|
 量子ACG| https://lzacg.org| 免费|
 我的Galgame资源发布站 - 忧郁的loli_忧郁的弟弟| https://www.ttloli.com| 免费|
